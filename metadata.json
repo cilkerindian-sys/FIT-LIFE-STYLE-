@@ -1,0 +1,6 @@
+{
+  "name": "GymAI Hub",
+  "description": "Modern gym management platform for beginners and gym owners with an AI fitness assistant, membership plans, private member dashboards, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
